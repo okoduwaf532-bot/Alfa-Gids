@@ -1,0 +1,15 @@
+**/.env*
+!**/.env.example
+**/node_modules/
+**/.next/
+**/.vercel/
+**/.firebase/
+**/coverage/
+**/.DS_Store
+**/*.tsbuildinfo
+**/*.pem
+**/*.p12
+**/*service-account*.json
+**/*firebase-adminsdk*.json
+**/*credentials*.json
+**/*.log
